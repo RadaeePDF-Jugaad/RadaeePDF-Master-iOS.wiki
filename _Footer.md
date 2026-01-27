@@ -1,5 +1,5 @@
 ----
-![alt](https://dev.radaeepdf.com/wp-content/uploads/2026/01/logo-radaee-wiki-resized-too-small.png)
+![alt](https://www.radaeepdf.com/wp-content/uploads/2026/01/logo-radaee-wiki-resized-too-small.png)
 
 RadaeePDF - Jugaad Srl
 https://www.radaeepdf.com
